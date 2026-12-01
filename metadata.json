@@ -1,0 +1,6 @@
+{
+  "name": "ShiftFit Routine",
+  "description": "Rotational 9-hour shift fitness, Indian home-cooked meal, and recovery planner for 2-week day and 2-week night schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
